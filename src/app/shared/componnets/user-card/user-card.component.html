@@ -1,0 +1,26 @@
+<!-- <div class="card user-card">
+
+
+    <button class="btn btn-primary">view posts</button>
+</div> -->
+
+<p-card>
+    <div class="user-card">
+        <div class="avatar-img">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuAAHA-2wtilPRMyNwEEE66SV5WkGms7-xkg&s"
+                alt="Avatar">
+        </div>
+
+        <h6 class="user-name">{{user.userName}}</h6>
+        <p class="user-email">{{user.email}}</p>
+        <p class="company-name">{{user.companyName}}</p>
+
+        <div class="company-catchphrase">
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+        </div>
+
+        <p-button label="view posts" [routerLink]="[`/users/${user.id}/posts`]"></p-button>
+    </div>
+
+
+</p-card>

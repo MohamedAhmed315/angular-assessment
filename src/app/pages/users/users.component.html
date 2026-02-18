@@ -1,0 +1,19 @@
+<div class="users-directory">
+    <div class="container">
+        <h2>👥 users directory</h2>
+        <div *ngIf="userList.length === 0; else userListContainer">
+            <h2>No users found</h2>
+        </div>
+
+        <ng-template #userListContainer class="user-list-container">
+            <input class="form-control mb-3" type="text" placeholder="Search users by name..." />
+
+            <div class="row">
+                <div *ngFor="let user of userList" class="col-lg-4">
+                    <app-user-card [user]="user"></app-user-card>
+                </div>
+            </div>
+        </ng-template>
+
+    </div>
+</div>

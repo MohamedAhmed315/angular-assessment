@@ -1,5 +1,7 @@
 import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { UserCardComponent } from "./shared/componnets/user-card/user-card.component";
+import { UserService } from './shared/services/user-service.service';
 
 @Component({
   selector: 'app-root',
@@ -9,4 +11,5 @@ import { RouterOutlet } from '@angular/router';
 })
 export class AppComponent {
   title = 'angular-assessment';
+
 }

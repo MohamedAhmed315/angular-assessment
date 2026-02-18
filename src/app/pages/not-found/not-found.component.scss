@@ -1,0 +1,26 @@
+.not-found {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    h1 {
+        text-align: center;
+        text-transform: capitalize;
+        font-size: 2rem;
+    }
+
+    p-button {
+        display: block;
+        width: fit-content;
+        border: solid 1px black;
+        padding: 1rem;
+        border-radius: 1rem;
+    }
+
+    .p-button {
+        text-transform: capitalize;
+    }
+}
